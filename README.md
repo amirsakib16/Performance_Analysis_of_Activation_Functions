@@ -1,2 +1,2 @@
-# Distinguishing the performance among the activation functions in neural networks and deep learning. The research includes the activation functions: Sigmoid | tanh | ReLU | Leaky ReLU ReLU(RReLU) | Parametric Leaky ReLU (PReLU) | Exponential Linear Unit (ELU) | Scaled Exponential Linear Unit (SELU) | Gaussian Error Linear Unit (GLEU) | Swish | Mish
+# Distinguishing the performance among the activation functions in Neural Networks, Deep Learning. The research includes the activation functions: Sigmoid | tanh | ReLU | Leaky ReLU ReLU(RReLU) | Parametric Leaky ReLU (PReLU) | Exponential Linear Unit (ELU) | Scaled Exponential Linear Unit (SELU) | Gaussian Error Linear Unit (GLEU) | Swish | Mish
 (Currently Working........................................................)
